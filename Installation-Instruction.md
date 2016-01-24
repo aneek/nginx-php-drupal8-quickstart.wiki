@@ -9,13 +9,26 @@ In this installation guide we will also assume that you have installed the [Open
 **Note:** I am using **_testme_** as the test application name.
 
 * In the application add the Nginx Cartridge.
-`rhc create-app testme http://cartreflect-claytondev.rhcloud.com/github/boekkooi/openshift-cartridge-nginx`
+```
+rhc create-app testme http://cartreflect-claytondev.rhcloud.com/github/boekkooi/openshift-cartridge-nginx
+```
 * Add the PHP cartridge to the application.
-`rhc cartridge add -a testme http://cartreflect-claytondev.rhcloud.com/github/boekkooi/openshift-cartridge-php`
+```
+rhc cartridge add -a testme http://cartreflect-claytondev.rhcloud.com/github/boekkooi/openshift-cartridge-php
+```
 * Since we are dealing with Drupal, we should install other necessary cartridges as well.
-  * Install MySQL. `rhc cartridge add -a testme mysql-5.5`
-  * Install CRON Service. `rhc cartridge add -a testme cron-1.4`
-  * If needed then install PHPMyAdmin as well. `rhc cartridge add -a testme phpmyadmin-4`
+  * Install MySQL. 
+  ```
+  rhc cartridge add -a testme mysql-5.5
+  ```
+  * Install CRON Service. 
+  ```
+  rhc cartridge add -a testme cron-1.4
+  ```
+  * If needed then install PHPMyAdmin as well. 
+  ```
+  rhc cartridge add -a testme phpmyadmin-4
+  ```
 * At this moment, the application should be cloned itself into your local machine. But if it doesn't then clone the application with `rhc clone testme`.
 * Into the application directory, add the quick start package.
 ```
